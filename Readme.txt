@@ -1,5 +1,12 @@
 Requires Aerospace Toolbox and DSP System Toolbox.
 
+CITATIONS
+Please cite one of the following publications (all included in the 'Documentations' folder) if you use the code for your work:
+- Simulator: [link to be added]
+- Reel-out flight controller: doi.org/10.5194/wes-11-2987-2026
+- Reel-in flight controller: doi.org/10.1016/j.renene.2026.126710
+- Winch controller: [link to be added]
+
 CREDITS
 - Simulator: Kitemill AS
 - Flight and winch controllers: Duc Nguyen (University of Bristol)
