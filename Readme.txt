@@ -1,4 +1,4 @@
-Requires Aerospace Toolbox and DSP System Toolbox.
+6-degree-of-freedom Simulink model of Kitemill's KM1 groundgen airborne wind energy system. Requires Aerospace Toolbox and DSP System Toolbox.
 
 CITATIONS
 Please cite one of the following publications (all included in the 'Documentations' folder) if you use the code for your work:
